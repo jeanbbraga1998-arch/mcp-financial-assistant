@@ -110,13 +110,13 @@ function Index() {
           </div>
 
           <div className="border-t border-border bg-card/60 p-3 sm:p-4">
-            <div className="mb-3 flex flex-wrap gap-2">
+            <div className="mb-3 flex gap-2 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible sm:pb-0">
               {SUGGESTIONS.map((s) => (
                 <button
                   key={s}
                   type="button"
                   onClick={() => ask(s)}
-                  className="rounded-full border border-border bg-secondary px-3 py-1.5 text-left text-xs text-secondary-foreground transition-colors hover:border-primary/50 hover:bg-accent focus-visible:outline-2 focus-visible:outline-ring"
+                  className="shrink-0 whitespace-nowrap rounded-full border border-border bg-secondary px-3 py-1.5 text-left text-xs text-secondary-foreground transition-colors hover:border-primary/50 hover:bg-accent focus-visible:outline-2 focus-visible:outline-ring"
                 >
                   {s}
                 </button>
