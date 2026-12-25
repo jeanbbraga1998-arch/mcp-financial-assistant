@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All financial figures derive from `src/data/plaidSandboxData.ts` through `src/lib/finance.ts`; never hard-code amounts in UI or chat answers. Why: one deterministic source of truth.
+- The chat is answered by the local deterministic engine in `src/lib/chatEngine.ts`; no AI/model or external API calls. Why: must work offline with no keys in the frontend.
